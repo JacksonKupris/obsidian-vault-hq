@@ -1,7 +1,7 @@
 {
   "id": "jk-vault-hq",
   "name": "Vault HQ",
-  "version": "0.6.540",
+  "version": "0.6.541",
   "minAppVersion": "1.4.0",
   "description": "Your vault's home screen: what to do today, where each project stands, and what got done.",
   "author": "Jackson",
